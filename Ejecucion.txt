@@ -1,0 +1,8 @@
+conda activate audioenv
+cd "D:\Repos\Personal\WhisperRepo"
+python whis.py "D:\"
+
+Prompt
+Esta es la transcripcion de :::CONTEXTO:::, haz apuntes un tanto detallados de esta transcripcion de audio que se hizo con whisper, por lo que no es muy certero, a parte no toda la transcripcion tiene rigor pues hay participaciones de alumnos tambien, silogras identificar dichas participaciones ignorlas. Si crees conveniente corrige o añade cosas que te parezcan importantes, nada mas, señala de favor cuando sean anotaciones tuyas. Tambien ponle un titulo descriptivo del contenido pero limitado, pues el documento llevara ese mismo nombre.
+Si hay tarea para llevar dejarla al final en su propia seccion
+Tambien te adjunto el archivo notas con el que te pediria que pusieras especial en la transcripsion al momento de hacer los apuntes
